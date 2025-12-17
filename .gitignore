@@ -1,0 +1,12 @@
+# Claude Code
+.claude/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
